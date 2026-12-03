@@ -59,7 +59,7 @@ arti402-naa-zerodce-lol-v2/
 ├── ARTI402_Group1_NAA_Zero_DCE.ipynb                  # End-to-end training & benchmarking notebook
 ├── docs/
 │   ├── ARTI402_Group1_NAA_Zero_DCE_IEEE_Final.pdf     # IEEE conference paper (PDF)
-│   └── ARTI402_Group1_NAA_Zero_DCE_Presentation.pptx  # Project presentation deck
+│   └── NAA-Zero-DCE Project Presentation (5).pptx     # Project presentation deck
 └── outputs/
     ├── benchmark_results.csv                          # Quantitative evaluation metrics
     ├── training_curves.png                            # 40-epoch training loss curves
