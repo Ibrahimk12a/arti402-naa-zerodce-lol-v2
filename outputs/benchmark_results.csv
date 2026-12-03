@@ -1,0 +1,7 @@
+Dataset,Model,PSNR,SSIM,LPIPS,FPS,Params
+LOL-v2 Real,Supervised U-Net,16.25,0.7383,0.2786,30.6,1928483
+LOL-v2 Real,Original Zero-DCE,14.5,0.4537,0.5381,47.2,79416
+LOL-v2 Real,Proposed NAA-Zero-DCE,16.243,0.4986,0.4829,21.1,83759
+LOL-v2 Synthetic,Supervised U-Net,20.341,0.8488,0.156,51.7,1928483
+LOL-v2 Synthetic,Original Zero-DCE,12.429,0.6849,0.38,80.7,79416
+LOL-v2 Synthetic,Proposed NAA-Zero-DCE,13.314,0.7249,0.3619,34.9,83759
